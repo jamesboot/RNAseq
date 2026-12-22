@@ -4,16 +4,7 @@
 # Author: James Boot, 21/08/2023
 # This script is designed to run on QMUL HPC
 
-##### Set queue options
-#$ -M j.boot@qmul.ac.uk            # Change to your email address 
-#$ -m bes
-#$ -cwd
-#$ -pe smp 2
-#$ -l h_vmem=8G
-#$ -l h_rt=240:00:00
-#$ -N YungYao_SRA-FASTQ-DUMP
-#$ -j y
-#####
+# Job settings (cores, memory, time, array size): see README.md
 
 module load sratools/2.10.8
 

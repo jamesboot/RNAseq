@@ -4,16 +4,7 @@
 # Author: James Boot, Date: 22/08/2023
 # This script is designed to run on QMUL HPC
 
-#####
-#$ -M j.boot@qmul.ac.uk                # Change to your email address 
-#$ -m bes
-#$ -cwd
-#$ -pe smp 1
-#$ -l h_vmem=2G  
-#$ -j y
-#$ -l h_rt=240:00:00
-#$ -N FastQC                           # Change the name of the job accordingly
-#####
+# Job settings (cores, memory, time, array size): see README.md
 
 # SECTION 1: Load module
 module load fastqc
