@@ -3,7 +3,7 @@
 # Run downloaded txt file through FilePreProcess.ipynb first to generate CSV
 
 # Setwd
-setwd('/Users/jamesboot/Documents/9.Genome Centre Files/GC-MI-10822/Pathway_Analysis/')
+setwd('/path/to/project/Pathway_Analysis/')
 
 # Load packages
 library(tidyverse)

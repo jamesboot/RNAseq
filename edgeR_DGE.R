@@ -1,7 +1,7 @@
 # Script for the analysis of Yung-Yao's bulk RNAseq data 
 
 # Setwd
-setwd('/Users/jamesboot/Documents/9.Genome Centre Files/RNAseq_Analysis/')
+setwd('/path/to/project/')
 
 # Load packages
 library(edgeR)
@@ -463,7 +463,7 @@ names(ranks) <- unfilt.res$GeneName
 ranks <- na.omit(ranks)
 
 # Load pathways
-base.dir <- '/Users/jamesboot/Documents/9.Genome Centre Files/GC-MV-10494/GC-MV-10495_Analysis_Output3'
+base.dir <- '/path/to/project/PROJECT_Analysis_Output3'
 HallmarkPathways <- gmtPathways(file.path(base.dir, 'h.all.v2023.1.Hs.symbols.gmt.txt'))
 CuratedPathways <- gmtPathways(file.path(base.dir, 'c2.cp.v2023.1.Hs.symbols.gmt.txt'))
 GOPathways <- gmtPathways(file.path(base.dir, 'c5.go.bp.v2023.1.Hs.symbols.gmt.txt'))

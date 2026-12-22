@@ -9,11 +9,11 @@ library(MASS)
 library(lmtest)
 
 # Set working directory
-setwd('/Users/jamesboot/Documents/GitHubEnterprise/RNAseq/')
+setwd('/path/to/RNAseq/')
 
 # Specify data and meta directory
-dataDir <- '/Users/jamesboot/Documents/9.Genome Centre Files/YungYao_Analysis/STAR'
-metaDir <- '/Users/jamesboot/Documents/9.Genome Centre Files/YungYao_Analysis/SRA'
+dataDir <- '/path/to/project/STAR'
+metaDir <- '/path/to/project/SRA'
 
 # Find files
 inFiles <- list.files(path = dataDir,
