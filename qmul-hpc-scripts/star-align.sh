@@ -4,15 +4,7 @@
 # Author: James Boot, 22/08/2023
 # This script is designed to run on QMUL HPC
 
-# Set queue options
-#$ -m e 					                # Email when completed
-#$ -M j.boot@qmul.ac.uk 	        # Send email to this address
-#$ -cwd						                # Set the working directory for the job to current directory
-#$ -pe smp 4				              # Request 4 cores
-#$ -l h_vmem=8G				            # Request 8GB RAM
-#$ -j y						                # Join stdout and stderr - standard output and standard error stream
-#$ -l h_rt=24:00:00			          # Request 10 hrs runtime
-#$ -t 1-58					              # Threading option - this should match the number of samples 
+# Job settings (cores, memory, time, array size): see README.md
 
 # Specify the parameters file containing sample names 
 SAMPLES=$(sed -n "${SGE_TASK_ID}p" Samples.txt)
