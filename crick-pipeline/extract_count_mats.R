@@ -1,4 +1,4 @@
-# Script for extracting bits and bobs for Giovanni
+# Purpose: Extract count matrices from the Crick RNA-seq pipeline output
 
 # Load packages
 library(DESeq2)
